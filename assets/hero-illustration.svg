@@ -1,0 +1,44 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background elements -->
+  <circle cx="450" cy="100" r="80" fill="#E0DECF" opacity="0.4"/>
+  <circle cx="120" cy="400" r="60" fill="#92A47A" opacity="0.3"/>
+  <circle cx="500" cy="350" r="50" fill="#7897AB" opacity="0.3"/>
+  
+  <!-- Main illustration: Growth chart with person -->
+  <g transform="translate(100, 80)">
+    <!-- Chart background -->
+    <rect x="0" y="200" width="400" height="200" rx="8" fill="#E0DECF" opacity="0.3"/>
+    
+    <!-- Chart bars -->
+    <rect x="40" y="300" width="60" height="100" rx="4" fill="#807D50"/>
+    <rect x="130" y="260" width="60" height="140" rx="4" fill="#92A47A"/>
+    <rect x="220" y="220" width="60" height="180" rx="4" fill="#7897AB"/>
+    <rect x="310" y="160" width="60" height="240" rx="4" fill="#223549"/>
+    
+    <!-- Trend line -->
+    <path d="M70 330 L160 290 L250 250 L340 190" stroke="#223549" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 4" opacity="0.6"/>
+    
+    <!-- Success circles -->
+    <circle cx="70" cy="330" r="8" fill="#92A47A"/>
+    <circle cx="160" cy="290" r="8" fill="#92A47A"/>
+    <circle cx="250" cy="250" r="8" fill="#92A47A"/>
+    <circle cx="340" cy="190" r="12" fill="#223549"/>
+    
+    <!-- Person silhouette -->
+    <g transform="translate(150, 50)">
+      <circle cx="50" cy="30" r="24" fill="#223549"/>
+      <path d="M50 54 C35 54 25 64 25 80 L25 130 L40 130 L40 90 L60 90 L60 130 L75 130 L75 80 C75 64 65 54 50 54 Z" fill="#223549"/>
+      <!-- Arm pointing up -->
+      <path d="M40 75 L15 40" stroke="#223549" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="15" cy="35" r="6" fill="#92A47A"/>
+    </g>
+  </g>
+  
+  <!-- Decorative elements -->
+  <path d="M50 50 L80 50 M65 35 L65 65" stroke="#92A47A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M520 420 L550 420 M535 405 L535 435" stroke="#7897AB" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Dollar signs -->
+  <text x="480" y="60" font-family="Arial" font-size="32" font-weight="bold" fill="#807D50">$</text>
+  <text x="540" y="450" font-family="Arial" font-size="24" font-weight="bold" fill="#92A47A">$</text>
+</svg>

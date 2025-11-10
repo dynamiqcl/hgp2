@@ -1,0 +1,8 @@
+<svg width="150" height="60" viewBox="0 0 150 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- B Corp in progress badge -->
+  <circle cx="30" cy="30" r="24" fill="none" stroke="#92A47A" stroke-width="3" stroke-dasharray="12 4"/>
+  <text x="30" y="38" font-family="Arial" font-size="28" font-weight="bold" fill="#223549" text-anchor="middle">B</text>
+  <text x="70" y="25" font-family="Arial" font-size="12" font-weight="bold" fill="#223549">Certificación</text>
+  <text x="70" y="40" font-family="Arial" font-size="10" fill="#807D50" font-style="italic">En progreso</text>
+  <path d="M22 30 L28 36 L38 24" stroke="#92A47A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" fill="none"/>
+</svg>
